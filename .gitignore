@@ -1,0 +1,25 @@
+#Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+#Логи и результаты
+data/app.log
+data/output.txt
+data/stats.json
+
+#IDE
+.idea/
+.vscode/
+
+#ОС
+.DS_Store
+Thumbs.db
